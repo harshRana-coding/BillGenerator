@@ -1,0 +1,7 @@
+Date,Particulars,VoucherType,VoucherNo,Debit,Credit
+,Opening Balance,,, 1000,
+01-01-2026,Cash Received,Receipt,R001, 5000,
+02-01-2026,Rent Paid,Payment,P001,, 1500
+03-01-2026,Sales,Invoice,INV001, 2000,
+05-01-2026,Purchase,Bill,B001,, 800
+10-01-2026,Cash Received,Receipt,R002, 3000,
